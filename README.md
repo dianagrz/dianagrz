@@ -11,13 +11,12 @@ Interested in:
 - optimization and metaheuristics
 - competitive programming
 
-Tools I use
+### Tools I use
 - Languages: Python, C++, C, TypeScript, JavaScript, Java, SQL, Bash, Rust, Perl
 - ML and data: scikit-learn, NumPy, SciPy, pandas, Matplotlib
 - Other: Git, Node.js, React Native, embedded C (STM32)
 
-Reach me: 
-
+### Reach me: 
 [LinkedIn](https://www.linkedin.com/in/dianagrz/?locale=en)
 
 [dianagarza013@gmail.com](mailto:dianagarza013@gmail.com)
