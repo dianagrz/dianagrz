@@ -8,7 +8,7 @@
 <a href="mailto:dianagarza013@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
  
 </div>
----
+
  
 I'm an Artificial Intelligence Engineering student at Universidad Panamericana in Mexico and a Software Engineering Intern at Oracle. I come from competitive programming and math olympiads, and I like problems that are hard, well defined and can be checked: algorithms, optimization, and AI that works well for the people who use it.
  
