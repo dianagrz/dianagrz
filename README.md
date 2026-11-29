@@ -1,7 +1,9 @@
 <div align="center">
+ 
 # Hi there! I'm Diana 👋
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=4F8EF7&center=true&vCenter=true&width=520&lines=AI+Engineering+student+%40+Universidad+Panamericana;Software+Engineering+Intern+%40+Oracle;Competitive+programmer+%26+math+olympian" alt="Typing intro" />
+
 <a href="https://www.linkedin.com/in/dianagrz/?locale=en"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:dianagarza013@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
  
